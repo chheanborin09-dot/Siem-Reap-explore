@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "621688643383",
+    "project_id": "explore-siem-reap",
+    "storage_bucket": "explore-siem-reap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:621688643383:android:8fceabc0dfd5a944d8c4b2",
+        "android_client_info": {
+          "package_name": "com.group2.siemreap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3rlS05FOfeGLQbSaDy7dAyXuXdSIF8qo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
