@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Explore Siem Reab"
+rootProject.name = "Explore Siem Reap"
 include(":app")
- 
